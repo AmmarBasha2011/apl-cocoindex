@@ -1,0 +1,20 @@
+{
+  "name": "cocoindex",
+  "package": "cocoindex",
+  "version": "1.0.0",
+  "title": "مكتبة cocoindex للغة APL",
+  "description": "مكتبة cocoindex للغة APL. كلمات عربية للغة APL تلف حزمة cocoindex.",
+  "entry": "cocoindex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cocoindex"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cocoindex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cocoindex"
+}
